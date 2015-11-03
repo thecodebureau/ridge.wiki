@@ -2,7 +2,7 @@ __[[ Collection ]]__
 __[[ Model ]]__  
 __[[ Router ]]__  
 __[[ View ]]__  
-__[[ Views ]]__
-- [[ Form ]]
-- [[ Login Form | LoginForm ]]
-- [[ Pagination ]]
+__[[ Views ]]__  
+\- [[ Form ]]  
+\- [[ Login Form | LoginForm ]]  
+\- [[ Pagination ]]  
