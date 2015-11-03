@@ -1,4 +1,4 @@
-# ridge/collection
+# Collection
 
 Use `require('ridge/collection')` to 
 
