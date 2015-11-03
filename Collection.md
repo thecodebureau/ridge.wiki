@@ -1,6 +1,6 @@
 # Collection
 
-Use `require('ridge/collection')` to 
+Use `require('ridge/collection')`.
 
 ## Modifications
 
