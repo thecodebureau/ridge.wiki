@@ -1,4 +1,8 @@
-__[[ View ]]__ 
+__[[ Collection ]]__  
+__[[ Model ]]__  
+__[[ Router ]]__  
+__[[ View ]]__  
 __[[ Views ]]__
 - [[ Form ]]
+- [[ Login Form ]]
 - [[ Pagination ]]
