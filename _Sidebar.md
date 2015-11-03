@@ -4,5 +4,5 @@ __[[ Router ]]__
 __[[ View ]]__  
 __[[ Views ]]__
 - [[ Form ]]
-- [[ Login Form ]]
+- [[ LoginForm | Login Form ]]
 - [[ Pagination ]]
