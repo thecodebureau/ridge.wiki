@@ -1,4 +1,4 @@
-# ridge/model
+# Model
 
 ## Extensions
 
