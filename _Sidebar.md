@@ -1,2 +1,4 @@
-- Pages
+_[[ View ]]_
+_[[ Views ]]_
 - [[ Form ]]
+- [[ Pagination ]]
