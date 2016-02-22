@@ -1,4 +1,5 @@
 __[[ Collection ]]__  
+__[Collection](/collection)__  
 __[[ Model ]]__  
 __[[ Router ]]__  
 __[[ View ]]__  
